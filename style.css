@@ -1,0 +1,71 @@
+body{
+
+    background-color: #0f172a;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+
+
+}
+
+
+
+h1 {color: #0fc;
+    text-align: center;/*alinhar o texto*/
+    text-shadow: 0px 0px 10px #0fc;/*fonte do texto*/
+    
+
+
+
+
+
+ }
+
+
+ h2{color: #eb0000; /*cor do texto*/
+    text-align: center;/*centralizar o texto*/
+    text-shadow: 0px 0px 10px #0087f5; /*efeito neon*/
+
+
+}
+
+
+
+ p{color: #e2e8f0;/*cor do texto*/
+    font-size: 19px; /*tamanho da fonte*/
+    text-align: justify; /*alinha o texto*/
+    width: 60%; /*largura do parágrafo*/
+    margin:5% auto;
+font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+
+}
+
+
+
+
+
+
+img{          
+        height: auto;   /* Mantém proporção da imagem */
+
+    width:  37%;  /*Define largura*/
+
+         max-width: 660px; /* limita tamanho máximo */
+
+  display: block; /*  Permite centralização      */
+
+       margin: 20px auto; /* centraliza a imagem */
+
+       border-radius: 10px; /* Bordas arredondadas*/
+
+
+
+
+
+}
+
+
+
+
+
+
